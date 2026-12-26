@@ -7,7 +7,7 @@ public class Reguler extends Layanan {
     }
 
     @Override
-    public String getJenis() {
+    public String getNama() {
         return "REGULER";
     }
 }
