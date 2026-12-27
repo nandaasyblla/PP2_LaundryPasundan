@@ -1,15 +1,5 @@
-﻿# Hasil kompilasi Java
-/bin/
+build/
+dist/
+nbproject/private/
 *.class
-
-# Folder build
-/build/
-/dist/
-
-# Konfigurasi IDE
-/nbproject/private/
-/.settings/
-
-# Konfigurasi database lokal
-/db.properties
-/config/db.properties
+config/db.properties
