@@ -205,7 +205,7 @@ public class FormLayanan extends JFrame {
 
     private String formatRupiah(BigDecimal nilai) {
         NumberFormat format = NumberFormat.getCurrencyInstance(
-            new Locale("id", "ID")
+           Locale.forLanguageTag("id-ID")
         );
 
         return format.format(nilai);
